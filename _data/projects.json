@@ -1233,6 +1233,15 @@
 	"foxget": false
   },
   {
+    "project": "VFPCompressionFLL",
+    "url": "https://github.com/VFPX/VFPCompressionFLL",
+    "description": "A modern drop-in replacement for vfpcompression.fll",
+    "state": "Beta",
+    "category": "Component",
+	"thorcfu": true,
+	"foxget": true
+  },
+  {
     "project": "VFPDosPrint",
     "url": "https://github.com/VFPX/VFPDosPrint",
     "description": "Generate text-based reports that can take full advantage of dot-matrix printer capabilities.",
@@ -1257,7 +1266,7 @@
     "state": "Production",
     "category": "Component",
 	"thorcfu": true,
-	"foxget": false
+	"foxget": true
   },
   {
     "project": "VFPOAuth",
