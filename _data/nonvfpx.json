@@ -1,5 +1,10 @@
 [
  {
+   "project": "Chromium ActiveX",
+   "url": "https://github.com/kulwantshimla-code/chromiumAcriveXforVFP",
+   "description": "Chromium ActiveX/OleControl for use with VFP forms"
+ },
+ {
    "project": "Custom Environment Helper",
    "url": "https://github.com/nfoxdev/nfCustomEnvHelper",
    "description": "Start VFP in separated environments with ease"
