@@ -100,6 +100,11 @@
    "description": "The Named parameters utility for processing and checking input EXE/APP parameters."
  },
  {
+   "project": "NETJSON",
+   "url": "https://github.com/iswithzhz/netjson",
+   "description": "Using a C# component to parse JSON and create VFP objects"
+ },
+ {
    "project": "NF Themes",
    "url": "https://github.com/nfoxdev/nfThemes",
    "description": "Set VFP colors in real time using color picker"
