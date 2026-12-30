@@ -162,6 +162,15 @@
 	"foxget": false
   },
   {
+    "project": "CopyToSQL",
+    "url": "https://github.com/DougHennig/CopyToSQL",
+    "description": "Upsizes the content of a VFP table (free table or part of a DBC) to a SQL Server table",
+    "state": "Production",
+    "category": "Tool",
+	"thorcfu": false,
+	"foxget": false
+  },
+  {
     "project": "Coverage Profiler",
     "url": "https://github.com/VFPX/CoverageProfiler",
     "description": "Provides analysis of coverage logs (XSource)",
